@@ -1,12 +1,6 @@
+-- Grounded in david-baker-ai (sources/launchpad_token.move, src/main.rs, scripts/rea_inspector.py, scripts/rsi_engine.py, symbol=BAKER)
 namespace LeanVerify
-
-structure Wallet where
-  balance : Nat
-  deriving Repr, DecidableEq
-
-structure ProtocolState where
-  totalSupply : Nat
-  vaultBalance : Nat
-  deriving Repr, DecidableEq
-
+def david_baker_aiInitialPrice : Nat := 100000
+def david_baker_aiSlope : Nat := 10
+def david_baker_aiDecimals : Nat := 9
 end LeanVerify
